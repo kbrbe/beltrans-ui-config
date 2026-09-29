@@ -288,8 +288,8 @@
           "label": "KBR",
           "description": "The KBR authority identifier"
         },
-        "location": {
-          "label": "Location",
+        "place": {
+          "label": "Place",
           "description": "The place where the organisation has its registered office"
         },
         "region": {

@@ -11,33 +11,29 @@ export const publisherProperties = `
       BIND(?id as ?uri__prefLabel)
     }
     #
-    # location
+    # place
     #
     UNION
     {
-      ?id schema:addressLocality ?location__id .
-        ?location__id a schema:Place ;
-                      rdfs:label ?locationName .
-      OPTIONAL {
-          ?location__id rdfs:comment ?locationCountry .
-      }
-      BIND(COALESCE(CONCAT(?locationName, ' (', ?locationCountry, ')'),?locationName) AS ?location__prefLabel)
+      ?id schema:address/schema:addressLocality ?place__id .
+        ?place__id a schema:Place ;
+                   rdfs:label ?place__prefLabel .
     }
     #
     # country
     #
     UNION
     {
-      ?id schema:addressLocality ?location__id .
-        ?location__id a schema:Place ;
-                      rdfs:comment ?country .
+      ?id schema:address/schema:addressLocality/schema:containedInPlace ?country__id .
+
+      ?country__id skos:prefLabel ?country__prefLabel .
     }
     #
     # region
     #
     UNION
     {
-      ?id schema:addressRegion ?region .
+      ?id schema:address/schema:addressRegion ?region .
     }
     #
     # ISNI
