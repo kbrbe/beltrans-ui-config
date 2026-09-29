@@ -218,7 +218,7 @@ export const manifestationProperties = `
                      rdfs:label "BnF" ;
                      rdf:value ?bnfIdentifier__prefLabel .
 
-      BIND(CONCAT("https://catalogue.bnf.fr/de/ark:/12148/", ?bnfIdentifier__prefLabel) AS ?bnfIdentifier__dataProviderUrl)
+      BIND(CONCAT("https://catalogue.bnf.fr/ark:/12148/", ?bnfIdentifier__prefLabel) AS ?bnfIdentifier__dataProviderUrl)
     }
 
     #
