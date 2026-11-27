@@ -68,7 +68,8 @@
               "type": "pmtiles",
               "inConfig": true,
               "url": "maps/world-z7.pmtiles",
-              "maxZoom": 7,
+              "maxDataZoom": 7,
+              "maxZoom": 12,
               "minZoom": 5
             }
         },
