@@ -303,18 +303,12 @@ export const sourceTargetMap = `
     
 export const manifestationsCSVQuery = `
 
-  SELECT DISTINCT ?local_id ?title
+  SELECT *
   WHERE {
     <FILTER>
-    ?id a btm:BeltransGenreTranslation .
+    ?id a btm:BeltransTranslation .
 
-    OPTIONAL {
-      ?id schema:name ?title . 
-    }
-
-    OPTIONAL {
-      ?id dcterms:identifier ?local_id . 
-    }
+    ${manifestationProperties}
   }
 `
 

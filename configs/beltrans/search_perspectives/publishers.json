@@ -53,11 +53,12 @@
         },
         "export": {
             "tabID": 8,
-            "component": "Export",
             "tabPath": "export",
             "tabIcon": "CloudDownload",
-            "resultClass": "publishers",
-            "facetClass": "publishers"
+            "component": "ExportCSV",
+            "facetClass": "publishers",
+            "sparqlQuery": "publishersCSVQuery",
+            "filterTarget": "id"
         },
         "jenaText": {
             "propertiesQueryBlock": "fullTextSearchProperties"
