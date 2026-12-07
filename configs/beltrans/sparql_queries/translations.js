@@ -50,7 +50,7 @@ export const manifestationProperties = `
     #
     UNION
     {
-      ?id schema:author ?author__id .
+      ?id marcrel:aut ?author__id .
         ?author__id schema:name ?author__prefLabel ;
                     dcterms:identifier ?authorID .
       BIND(CONCAT("/${personsPerspectiveID}/page/", REPLACE(STR(?authorID), "^.*\\\\/(.+)", "$1")) AS ?author__dataProviderUrl)
@@ -61,7 +61,7 @@ export const manifestationProperties = `
     #
     UNION
     {
-      ?id schema:translator ?translator__id .
+      ?id marcrel:trl ?translator__id .
       ?translator__id schema:name ?translator__prefLabel ;
                       dcterms:identifier ?translatorID .
       BIND(CONCAT("/${personsPerspectiveID}/page/", REPLACE(STR(?translatorID), "^.*\\\\/(.+)", "$1")) AS ?translator__dataProviderUrl)
