@@ -11,7 +11,7 @@
     },
     "baseURI": "http://kbr.be/id/data",
     "URITemplate": "<BASE_URI>/<LOCAL_ID>",
-    "facetClass": "schema:Person",
+    "facetClass": "btm:BELTRANSPersonContributor",
     "frontPageImage": "main_page/Authors.jpg",
     "searchMode": "faceted-search",
     "enableDynamicLanguageChange": false,
