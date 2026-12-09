@@ -178,7 +178,7 @@
     "persons": {
       "label": "Authors",
       "facetResultsType": "authors",
-      "shortDescription": "Authors, illustrators, editors and translators involved in book translations",
+      "shortDescription": "Authors, illustrators, editors and translators involved in the BELTRANS book translations",
       "longDescription": "<p class=\"MuiTypography-root MuiTypography-body1 MuiTypography-paragraph\"> Use this entry point to access data related to authors, illustrators, editors and translators involved in book translations. See <a href=\"/instructions\">instructions</a> for using the filters. The result view can be selected using the tabs: </p> ",
       "instancePage": {
         "label": "Authors",
@@ -264,7 +264,7 @@
     "publishers": {
       "label": "Publishers",
       "facetResultsType": "publishers",
-      "shortDescription": "Publishers and other organisations (e.g. translation agencies) involved in book translation",
+      "shortDescription": "Publishers and some other publishing/editorial organisations (e.g. translation agencies) involved in the BELTRANS book translation",
       "longDescription": "<p class=\"MuiTypography-root MuiTypography-body1 MuiTypography-paragraph\"> Use this entry point to access data related to organizational contributors (publishers, translation agencies, etc.</p>",
       "instancePage": {
         "label": "Publishers",
@@ -305,8 +305,8 @@
     "translations": {
       "label": "Translations",
       "facetResultsType": "translations",
-      "shortDescription": "Translations of the BELTRANS corpus",
-      "longDescription": "<p class=\"MuiTypography-root MuiTypography-body1 MuiTypography-paragraph\"> Use this entry point to access data related to translations of the BELTRANS corpus. </p><ul class=\"MuiTypography-root MuiTypography-body1\"> <li> <strong>TABLE</STRONG> view gives you a list of specific translations, and the related contributors. </li> <li> <strong>EXPORT</strong> the shown data as CSV file. </li> </ul>",
+      "shortDescription": "Translations within the BELTRANS corpus",
+      "longDescription": "<p class=\"MuiTypography-root MuiTypography-body1 MuiTypography-paragraph\"> Translations in French and/or Dutch published between 1970 and 2020 from books written by Belgian authors in Dutch or French. Use this entry point to access data related to translations of the BELTRANS corpus. </p><ul class=\"MuiTypography-root MuiTypography-body1\"> <li> <strong>TABLE</STRONG> view gives you a list of specific translations, and the related contributors. </li> <li> <strong>EXPORT</strong> the shown data as CSV file. </li> </ul>",
       "instancePage": {
         "label": "Translation",
         "description": "<p class=\"MuiTypography-root MuiTypography-body1 MuiTypography-paragraph\">This page lists detailed information about a selected translation. In addition to the tabular overview across multiple translations, this page includes provenance information in the form of links to different used bibliographic data sources based on which this record was created.</p>"
