@@ -264,7 +264,7 @@
     "publishers": {
       "label": "Publishers",
       "facetResultsType": "publishers",
-      "shortDescription": "Publishers and some other publishing/editorial organisations (e.g. translation agencies) involved in the BELTRANS book translation",
+      "shortDescription": "Publishers and some other publishing/editorial organisations (e.g. translation agencies) involved in the BELTRANS book translations",
       "longDescription": "<p class=\"MuiTypography-root MuiTypography-body1 MuiTypography-paragraph\"> Use this entry point to access data related to organizational contributors (publishers, translation agencies, etc.</p>",
       "instancePage": {
         "label": "Publishers",

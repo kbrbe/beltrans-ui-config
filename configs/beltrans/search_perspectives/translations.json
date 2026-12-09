@@ -359,6 +359,12 @@
           "sortDirection": "desc",
           "pieChartButton": true
         },
+	"targetYearOfPublication": {
+	  "containerClass": "four",
+	  "facetType": "timespan",
+	  "filterType": "timespanFilter",
+	  "predicate": "schema:datePublished"
+	},
         "isbn13": {
             "facetType": "text", 
             "filterType": "textFilter",
